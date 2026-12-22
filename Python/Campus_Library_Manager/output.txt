@@ -1,0 +1,10 @@
+Alice borrowed: Book: Python 101 by A. Rao (ID 1)
+Could not borrow: item is not available
+Book: Python 101 by A. Rao (ID 1)
+Alice returned the item and late fee is 6
+bob borrowed Magzine: Times of India - 101 (ID 1)
+the requested item is not in the list
+Book: Python 101 by A. Rao (ID 1) -> late fee for 3 days: Rs 6
+Magzine: Times of India - 101 (ID 1) -> late fee for 3 days: Rs 3
+DVD: Game of thrones of 60 (ID 1) -> late fee for 3 days: Rs 15
+Total items created: 3
